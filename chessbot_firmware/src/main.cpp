@@ -2,7 +2,7 @@
 #include <Angles.h>
 
 // put function declarations here:
-int myFunction(int, int);
+
 
 void setup() {
   // put your setup code here, to run once:
@@ -10,12 +10,14 @@ void setup() {
 
   using namespace Angles;
 
-  int result = myFunction(2, 3);
-  Vect2d vect = Vect2d(1,1);
+  Vect2d vect = Vect2d(0,1);
   Armangles output = calculate(vect);
   Serial.println("Hello World!! :)");
-  Serial.println(output.shoulder);
-  Serial.println(output.elbow);
+  Serial.println("blah)");
+  Serial.println(UPPER_ARM);
+  Serial.println(FOREARM);
+  Serial.println(output.shoulder * 180 / 3.1415926);
+  Serial.println(output.elbow * 180 / 3.1415926);
 }
 
 void loop() {
@@ -23,6 +25,3 @@ void loop() {
 }
 
 // put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
-}

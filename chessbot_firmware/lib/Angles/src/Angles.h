@@ -11,8 +11,8 @@ namespace Angles {
     const int SCREW_LOCATION_Y = -20;
     //Total straight arm length (for test case) = sqrt(95^2 + 35^2) = 101.24228365658293466623451144951
     //Half length = 50.621141828291467333117255724753
-    const float UPPER_ARM = 5.75;   //5.75
-    const float FOREARM = 8.5;    //8.5
+    const float UPPER_ARM = 1;   //5.75inch
+    const float FOREARM = 1;    //8.5inch
 
     //initial angle is facing right relative to board
     const float START_ANGLE_UPPER_ARM = 0;

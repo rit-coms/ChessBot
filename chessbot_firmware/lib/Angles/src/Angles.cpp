@@ -1,6 +1,8 @@
 #include <math.h>
 #include "angles.h"
 #include "vector.h"
+#include <Arduino.h>
+
 
 namespace Angles{
     /** a = forearm length
@@ -15,8 +17,14 @@ namespace Angles{
         float theta = atan2(vect.y, vect.x);
         float c = sqrt(vect.x*vect.x + vect.y*vect.y);
         float alpha = inner_angle(FOREARM, UPPER_ARM, c);
+        float beta = inner_angle(c, UPPER_ARM, FOREARM);
 
-        float beta = inner_angle(UPPER_ARM, c, FOREARM);
+        Serial.println(FOREARM);
+        Serial.println(UPPER_ARM);
+        Serial.println(c);
+        Serial.println(theta * 180 / 3.14);
+        Serial.println(alpha * 180 / 3.14);
+        Serial.println(beta * 180 / 3.14);
 
         return Armangles{alpha+theta, beta};
     }
