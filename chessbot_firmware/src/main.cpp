@@ -1,11 +1,23 @@
 #include <Arduino.h>
+#include <Angles.h>
 
 // put function declarations here:
-int myFunction(int, int);
+
 
 void setup() {
   // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  Serial.begin(9600);
+
+  using namespace Angles;
+
+  Vect2d vect = Vect2d(0,1);
+  Armangles output = calculate(vect);
+  Serial.println("Hello World!! :)");
+  Serial.println("blah)");
+  Serial.println(UPPER_ARM);
+  Serial.println(FOREARM);
+  Serial.println(output.shoulder * 180 / 3.1415926);
+  Serial.println(output.elbow * 180 / 3.1415926);
 }
 
 void loop() {
@@ -13,6 +25,3 @@ void loop() {
 }
 
 // put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
-}
